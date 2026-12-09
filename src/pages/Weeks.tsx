@@ -15,11 +15,9 @@ export default function Weeks() {
   return (
     <div className="page">
       <header className="page-head">
-        <p className="eyebrow">Practice by week</p>
-        <h1>12 weeks of Statistics 1</h1>
+        <h1>Practise by week</h1>
         <p className="lede">
-          Each week opens with a short introduction and the formulas you need, followed by every previous-year question
-          on that topic, latest term first.
+          Review the key ideas and formulas, then work through past questions for that topic.
         </p>
       </header>
 
@@ -34,18 +32,17 @@ export default function Weeks() {
               const pct = qs.length ? Math.round((done / qs.length) * 100) : 0;
               return (
                 <Link key={n} to={`/week/${n}`} className="week-card">
-                  <div className="week-card-top">
-                    <span className="week-num">Week {n}</span>
-                    <span className="week-count">{qs.length} Qs</span>
+                  <span className="week-num">Week {n}</span>
+                  <div className="week-topic">
+                    <h3>{w.title}</h3>
+                    <p>{w.tagline}</p>
                   </div>
-                  <h3>{w.title}</h3>
-                  <p>{w.tagline}</p>
-                  <div className="progress" aria-label={`${done} of ${qs.length} solved`}>
-                    <span style={{ width: `${pct}%` }} />
+                  <div>
+                    <div className="progress" aria-hidden="true">
+                      <span style={{ width: `${pct}%` }} />
+                    </div>
+                    <div className="progress-label">{done}/{qs.length} solved</div>
                   </div>
-                  <span className="progress-label">
-                    {done}/{qs.length} solved
-                  </span>
                 </Link>
               );
             })}

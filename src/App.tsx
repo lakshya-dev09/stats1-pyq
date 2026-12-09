@@ -30,19 +30,19 @@ function Shell() {
           <Link to="/" className="brand">
             <span className="brand-mark" aria-hidden="true">σ</span>
             <span>
-              Stats&nbsp;1 <em>PYQ</em>
+              Stats&nbsp;1 <em className="brand-edition">PYQ</em>
             </span>
           </Link>
-          <nav className="nav-links">
+          <nav className="nav-links" aria-label="Main navigation">
             <NavLink to="/weeks">Weeks</NavLink>
             <NavLink to="/papers">Papers</NavLink>
             <NavLink to="/saved">Saved</NavLink>
-            <NavLink to="/upload">Upload</NavLink>
+            <NavLink to="/upload">Upload PDF</NavLink>
           </nav>
           <button
             className="icon-btn"
             onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
-            aria-label="Toggle dark mode"
+            aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
             title="Toggle theme"
           >
             {theme === 'dark' ? (
@@ -75,8 +75,7 @@ function Shell() {
       </main>
       <footer className="site-foot">
         <p>
-          Previous-year questions from the IIT Madras BS Statistics for Data Science I (BSMA1002) exams, organised for
-          practice. Not an official IITM resource.
+          Independent practice archive for IIT Madras BS Statistics for Data Science I.
         </p>
       </footer>
     </>
