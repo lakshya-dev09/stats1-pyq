@@ -11,7 +11,6 @@ export default function Saved() {
   return (
     <div className="page">
       <header className="page-head">
-        <p className="eyebrow">Your list</p>
         <h1>Saved &amp; to revise</h1>
         <p className="lede">Bookmarked questions and the ones you got wrong. Progress is stored only in this browser.</p>
       </header>

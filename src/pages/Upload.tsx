@@ -92,11 +92,9 @@ export default function Upload() {
   return (
     <div className="page">
       <header className="page-head">
-        <p className="eyebrow">Your own papers</p>
         <h1>Upload a question paper</h1>
         <p className="lede">
-          Drop in an IITM question-paper PDF. It is split by subject, then into separate questions you can practise with
-          instant checking. Everything happens in your browser; the file is never uploaded anywhere.
+          Choose an official IITM question-paper PDF to practise one subject at a time. Your split papers stay in this browser.
         </p>
       </header>
 
